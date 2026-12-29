@@ -1,0 +1,16 @@
+
+{
+  "name": "sarvam",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SARVAM - AI-powered Everyday Life Ecosystem",
+  "scripts": {
+    "dev:web": "pnpm --filter web dev",
+    "build:web": "pnpm --filter web build",
+    "lint:web": "pnpm --filter web lint"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "packageManager": "pnpm@12.29.0"
+}

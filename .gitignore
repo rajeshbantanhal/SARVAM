@@ -1,0 +1,17 @@
+
+node_modules/
+.next/
+.expo/
+dist/
+build/
+coverage/
+
+.env
+.env.local
+.env.*.local
+!.env.example
+
+.vercel/
+.DS_Store
+Thumbs.db
+*.log
