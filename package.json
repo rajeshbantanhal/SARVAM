@@ -5,6 +5,9 @@
   "private": true,
   "description": "SARVAM - AI-powered Everyday Life Ecosystem",
   "scripts": {
+    "dev:dashboard": "pnpm --dir dashboard dev",
+    "build:dashboard": "pnpm --dir dashboard build",
+    "start:dashboard": "pnpm --dir dashboard start",
     "dev:web": "pnpm --filter web dev",
     "build:web": "pnpm --filter web build",
     "lint:web": "pnpm --filter web lint"
